@@ -56,7 +56,8 @@ Toolchain used for the verified build:
 export JAVA_HOME="$PWD/.toolchain/jdk/jdk-17.0.21+9"   # or your own JDK 17
 ./gradlew assembleDebug
 
-# install on a connected phone (USB debugging enabled)
+# install on a connected phone (USB debugging enabled); download the release
+# APK first and run this from the folder it landed in
 adb install -r LevelUp-1.0-debug.apk
 # or, after rebuilding:
 adb install -r app/build/outputs/apk/debug/app-debug.apk
