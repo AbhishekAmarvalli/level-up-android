@@ -323,3 +323,7 @@ app/src/main/res/
   font/                         Bundled JetBrains Mono
   xml/                          Widget provider metadata
 ```
+
+## License
+
+MIT - see [LICENSE](./LICENSE).
