@@ -12,11 +12,11 @@ Google Drive backup.
 
 ## Download the APK
 
-[![Download Level Up 1.0 APK](https://img.shields.io/badge/Download_Level_Up_1.0-APK-E24B4B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AbhishekAmarvalli/level-up-android/raw/main/LevelUp-1.0-debug.apk)
+[![Download Level Up 1.0 APK](https://img.shields.io/badge/Download_Level_Up_1.0-APK-E24B4B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AbhishekAmarvalli/level-up-android/releases/latest/download/LevelUp-1.0-debug.apk)
 
-**Tap the button above to download [`LevelUp-1.0-debug.apk`](./LevelUp-1.0-debug.apk).**
+**Tap the button above to download the APK from the [v1.0.0 release](https://github.com/AbhishekAmarvalli/level-up-android/releases/tag/v1.0.0).**
 
-- **Location in this project:** `LevelUp-1.0-debug.apk` (repository root)
+- **Where it lives:** attached to the GitHub release, not committed to the repository
 - **Requirements:** Android 8.0 or newer (`minSdk 26`), about 16 MB
 - **SHA-256:** `e1f6f0b25f605ad310a21328f5eb237d9f6be1de5f54ecf0522cc8bd2ad4f162`
 - This is a debug build signed with the debug keystore. When opening the file, allow your
@@ -29,7 +29,7 @@ Google Drive backup.
 | Item | Path |
 | --- | --- |
 | Complete Android Studio project | repository root |
-| Debug APK (download) | `LevelUp-1.0-debug.apk` |
+| Debug APK (download) | [`v1.0.0` release asset](https://github.com/AbhishekAmarvalli/level-up-android/releases/tag/v1.0.0) |
 | Fresh Gradle build output | `app/build/outputs/apk/debug/app-debug.apk` |
 | Source | `app/src/main/java/com/levelup/app` |
 | Design resources | `app/src/main/res` |

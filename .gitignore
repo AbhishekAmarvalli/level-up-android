@@ -1,4 +1,4 @@
-# Gradle / Android build output
+﻿# Gradle / Android build output
 .gradle/
 build/
 app/build/
@@ -39,5 +39,3 @@ google-services.json
 *.log
 lint-results*
 
-# Downloadable build published for the README link
-!LevelUp-1.0-debug.apk
